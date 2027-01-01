@@ -367,6 +367,7 @@ dependencies = [
 [package.dev-dependencies]
 dev = [
     { name = "prek" },
+    { name = "pytest" },
     { name = "pytest-cov" },
     { name = "pytest-ruff" },
     { name = "pytest-ty" },
@@ -384,6 +385,7 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "prek", specifier = ">=0.4.6" },
+    { name = "pytest" },
     { name = "pytest-cov" },
     { name = "pytest-ruff" },
     { name = "pytest-ty" },
